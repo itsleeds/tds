@@ -1,5 +1,6 @@
-FROM ghcr.io/geocompx/pythonr
-# Trigger tds image rebuild on ultra-slim geocompx/pythonr (Python 3.14 + R 4.6.2 + Debian 13 trixie)
+ARG BASE_IMAGE=ghcr.io/geocompx/pythonr
+FROM ${BASE_IMAGE}
+# Trigger tds image rebuild on ultra-slim geocompx/pythonr (Python 3.15 + R 4.6.2 + Debian 13 trixie + geopolars)
 
 ENV PKG_SYSREQS=false
 

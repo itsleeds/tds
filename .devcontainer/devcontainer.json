@@ -12,7 +12,8 @@
 				"r.sessionWatcher": true,
 				"r.plot.backend": "auto",
 				"r.bracketedPaste": true,
-				"r.interactive.executionTarget": "terminal"
+				"r.interactive.executionTarget": "terminal",
+				"python.defaultInterpreterPath": "/usr/local/bin/python"
 			},
 			"extensions": [
 				"REditorSupport.r",

@@ -9,6 +9,8 @@ seaborn
 ipykernel
 osmnx
 pandas
+polars
+geopolars
 pystats19
 openpyxl
 scipy
